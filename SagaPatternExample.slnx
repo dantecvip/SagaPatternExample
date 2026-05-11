@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="InventoryService/InventoryService.csproj" />
+  <Project Path="OrderService/OrderService.csproj" />
+  <Project Path="PaymentService/PaymentService.csproj" />
+  <Project Path="SagaOrchestration/SagaOrchestration.csproj" />
+  <Project Path="SharedMessages/SharedMessages.csproj" />
+</Solution>

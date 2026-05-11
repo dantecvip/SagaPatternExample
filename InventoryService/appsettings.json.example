@@ -1,0 +1,15 @@
+{
+  "EventBusSettings": {
+    "Host": "rabbitmq.example.com",
+    "User": "user",
+    "Password": "password",
+    "VirtualHost": "/"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
